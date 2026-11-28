@@ -7,6 +7,10 @@ on:
   schedule:
     - cron: '20 * * * *' # Every hour with a 20 minute offset
 
+concurrency:
+  group: singleton
+  cancel-in-progress: true
+
 jobs:
   # Runs Renovate
   renovate:
