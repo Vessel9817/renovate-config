@@ -38,4 +38,4 @@ jobs:
           configurationFile: renovate-global.json
           token: '${{ steps.get_token.outputs.token }}'
         env:
-          LOG_LEVEL: 'debug'
+          LOG_LEVEL: debug
