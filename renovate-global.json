@@ -4,6 +4,7 @@
     "platformCommit": "enabled",
     "minimumReleaseAge": "2 weeks",
     "extends": [
+        "docker:pinDigests",
         "helpers:pinGitHubActionDigests",
         ":configMigration"
     ],
