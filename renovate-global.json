@@ -4,9 +4,13 @@
     "platformCommit": "enabled",
     "minimumReleaseAge": "2 weeks",
     "extends": [
+        "config:recommended",
         "docker:pinDigests",
         "helpers:pinGitHubActionDigests",
-        ":configMigration"
+        ":configMigration",
+        ":pinDevDependencies",
+        "abandonments:recommended",
+        "security:minimumReleaseAgeNpm"
     ],
     "automergeStrategy": "squash",
     "repositories": [
