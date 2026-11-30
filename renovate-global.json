@@ -6,6 +6,7 @@
     "extends": [
         "helpers:pinGitHubActionDigests"
     ],
+    "automergeStrategy": "squash",
     "repositories": [
         {
             "repository": "Vessel9817/onion-site-template",
