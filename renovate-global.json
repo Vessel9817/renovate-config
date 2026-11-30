@@ -1,31 +1,31 @@
 {
-    "$schema": "https://docs.renovatebot.com/renovate-global-schema.json",
-    "platform": "github",
-    "platformCommit": "enabled",
-    "minimumReleaseAge": "2 weeks",
-    "extends": [
-        "config:recommended",
-        "docker:pinDigests",
-        "helpers:pinGitHubActionDigests",
-        ":configMigration",
-        ":pinDevDependencies",
-        "abandonments:recommended",
-        "security:minimumReleaseAgeNpm"
-    ],
-    "automergeStrategy": "squash",
-    "git-submodules": {
-        "enabled": true
-    },
-    "repositories": [
-        {
-            "repository": "Vessel9817/onion-site-template",
-            "allowedCommands": [
-                "npm run workspaces:fix",
-                "npm i --no-fund --ignore-scripts"
-            ],
-            "allowedEnv": [
-                "npm_config_workspaces"
-            ]
-        }
-    ]
+  "$schema": "https://docs.renovatebot.com/renovate-global-schema.json",
+  "platform": "github",
+  "platformCommit": "enabled",
+  "minimumReleaseAge": "2 weeks",
+  "extends": [
+    "config:recommended",
+    "docker:pinDigests",
+    "helpers:pinGitHubActionDigests",
+    ":configMigration",
+    ":pinDevDependencies",
+    "abandonments:recommended",
+    "security:minimumReleaseAgeNpm"
+  ],
+  "automergeStrategy": "squash",
+  "git-submodules": {
+    "enabled": true
+  },
+  "repositories": [
+    {
+      "repository": "Vessel9817/onion-site-template",
+      "allowedCommands": [
+        "npm run workspaces:fix",
+        "npm i --no-fund --ignore-scripts"
+      ],
+      "allowedEnv": [
+        "npm_config_workspaces"
+      ]
+    }
+  ]
 }
