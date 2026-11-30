@@ -12,6 +12,9 @@
             "allowedCommands": [
                 "npm run workspaces:fix",
                 "npm i --no-fund --ignore-scripts"
+            ],
+            "allowedEnv": [
+                "npm_config_workspaces"
             ]
         }
     ]
