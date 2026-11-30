@@ -4,7 +4,8 @@
     "platformCommit": "enabled",
     "minimumReleaseAge": "2 weeks",
     "extends": [
-        "helpers:pinGitHubActionDigests"
+        "helpers:pinGitHubActionDigests",
+        ":configMigration"
     ],
     "automergeStrategy": "squash",
     "repositories": [
