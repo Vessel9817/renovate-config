@@ -13,6 +13,9 @@
         "security:minimumReleaseAgeNpm"
     ],
     "automergeStrategy": "squash",
+    "git-submodules": {
+        "enabled": true
+    },
     "repositories": [
         {
             "repository": "Vessel9817/onion-site-template",
