@@ -19,6 +19,7 @@
     {
       "repository": "Vessel9817/onion-site-template",
       "allowedCommands": [
+        "npm ci --prefix=./src/workspaces --no-fund --ignore-scripts",
         "npm run workspaces:fix",
         "npm i --no-fund --ignore-scripts"
       ],
