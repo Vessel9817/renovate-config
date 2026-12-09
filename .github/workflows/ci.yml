@@ -1,7 +1,7 @@
 
 # yaml-language-server: $schema=https://www.schemastore.org/github-workflow.json
 
-name: Renovate
+name: CI
 
 on:
   push:
