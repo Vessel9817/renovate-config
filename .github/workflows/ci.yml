@@ -14,7 +14,7 @@ jobs:
     runs-on: ${{ matrix.os }}
     timeout-minutes: 10
     container:
-      image: ghcr.io/renovatebot/renovate:45.25.2-full@sha256:ff4d44e66bcaec60fa81a9d3b5e3e7dc09971b94c6b6395b2647e09abc0967e9
+      image: ghcr.io/renovatebot/renovate:44.240.0-full@sha256:2a47f36a5cd01659b45623e304762d2b3f527fa74a17bc57ae1879b8d22b8e80
       # GitHub-hosted runners run as `1001:127` (ubuntu:docker)
       options: -u 1001:0 --group-add 1000 --group-add 12021 --group-add 127
     strategy:
