@@ -16,6 +16,9 @@ jobs:
       matrix:
         os: [ubuntu-24.04]
     steps:
+      # https://docs.renovatebot.com/getting-started/installing-onboarding/#self-hosting-on-windows
+      - name: Configure Git user
+        run: git config --global core.autocrlf input
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
