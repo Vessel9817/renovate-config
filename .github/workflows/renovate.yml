@@ -21,6 +21,9 @@ jobs:
       matrix:
         os: [ubuntu-24.04]
     steps:
+      # https://docs.renovatebot.com/getting-started/installing-onboarding/#self-hosting-on-windows
+      - name: Configure Git user
+        run: git config --global core.autocrlf input
       - name: Get token
         id: get_token
         uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
@@ -35,6 +38,7 @@ jobs:
       - name: Renovate
         uses: renovatebot/github-action@ebcbb513d07ead4d9c0c2139064301db05e84a3e # v46.3.15
         with:
+          renovate-image: ghcr.io/renovatebot/renovate:44.240.0-full@sha256:2a47f36a5cd01659b45623e304762d2b3f527fa74a17bc57ae1879b8d22b8e80
           configurationFile: renovate-global.json
           token: '${{ steps.get_token.outputs.token }}'
         env:
