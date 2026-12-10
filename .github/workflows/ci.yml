@@ -30,4 +30,4 @@ jobs:
         with:
           persist-credentials: false
       - name: Validate global Renovate config
-        run: renovate-config-validator renovate-global.json
+        run: renovate-config-validator --strict renovate-global.json
