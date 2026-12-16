@@ -1,2 +1,4 @@
 # Renovate self-hosted configuration settings, included here for security reasons
-*.json[c5]? @Vessel9817
+*.json @Vessel9817
+*.jsonc @Vessel9817
+*.json5 @Vessel9817
