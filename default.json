@@ -1,0 +1,4 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-global-schema.json",
+  "extends": ["github>Vessel9817/renovate-config//basic.json"]
+}
